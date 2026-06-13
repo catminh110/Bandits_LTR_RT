@@ -207,16 +207,6 @@ const DOCUMENTS: Document[] = (() => {
   });
 })();
 
-// Position bias: P(click | pos) = 1/log2(pos+2)
-function positionBias(pos: number): number {
-  return 1 / Math.log2(pos + 2);
-}
-
-function simulateClick(docIdx: number, pos: number): boolean {
-  const p = DOCUMENTS[docIdx].trueCTR * positionBias(pos);
-  return Math.random() < Math.min(p, 1.0);
-}
-
 // ─── Component ────────────────────────────────────────────────────────────────
 const HISTORY_SIZE = 50;
 
@@ -291,7 +281,7 @@ export default function SimulationSection() {
 
     const model = getModel();
     // Update all shown docs: clicked = reward 1, others = reward 0
-    currentRankedRef.current.forEach((dIdx, p) => {
+    currentRankedRef.current.forEach((dIdx) => {
       const reward = dIdx === docIdx ? 1 : 0;
       model.update(dIdx, DOCUMENTS[dIdx].features, reward);
     });
