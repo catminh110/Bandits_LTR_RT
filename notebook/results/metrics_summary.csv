@@ -1,7 +1,7 @@
 Dataset,Model,Bounce Rate,Δ Bounce vs Static,Avg CTR,Cum. Regret
 Synthetic (ideal),Static LTR,16.4%,+0.0%,0.2948,1113.25
-Synthetic (ideal),ε-Greedy,23.2%,+41.5%,0.2524,1299.56
-Synthetic (ideal),LinUCB,14.4%,-12.2%,0.3064,1072.30
-Enhanced Synthetic (MSLR-style),Static LTR,5.2%,+0.0%,0.3596,1983.10
-Enhanced Synthetic (MSLR-style),ε-Greedy,5.8%,+11.5%,0.4100,1734.06
-Enhanced Synthetic (MSLR-style),LinUCB,4.6%,-11.5%,0.4428,1617.06
+Synthetic (ideal),ε-Greedy,22.0%,+34.1%,0.2640,1236.27
+Synthetic (ideal),LinUCB,14.6%,-11.0%,0.3056,1063.60
+MSLR-WEB10K,Static LTR,62.6%,+0.0%,0.0868,1336.52
+MSLR-WEB10K,ε-Greedy,36.8%,-41.2%,0.1760,813.32
+MSLR-WEB10K,LinUCB,31.4%,-49.8%,0.1952,750.99

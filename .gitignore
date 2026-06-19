@@ -39,3 +39,12 @@ notebook/.ipynb_checkpoints/
 # OS
 Thumbs.db
 Desktop.ini
+
+# Python Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Data
+data/
